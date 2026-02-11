@@ -1,0 +1,182 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.header {
+  background: #2c3e50;
+  color: white;
+  padding: 16px 24px;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.header h1 {
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.search-form {
+  display: flex;
+  gap: 8px;
+  flex: 1;
+  max-width: 500px;
+}
+
+.search-input {
+  flex: 1;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+.search-input:focus {
+  outline: 2px solid #3498db;
+}
+
+.search-button {
+  padding: 10px 24px;
+  background: #3498db;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.search-button:hover {
+  background: #2980b9;
+}
+
+.search-button:disabled {
+  background: #7f8c8d;
+  cursor: not-allowed;
+}
+
+.nearby-button {
+  padding: 10px 24px;
+  background: #27ae60;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.nearby-button:hover {
+  background: #1e8449;
+}
+
+.nearby-button:disabled {
+  background: #7f8c8d;
+  cursor: not-allowed;
+}
+
+.content {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+}
+
+.sidebar {
+  width: 26%;
+  min-width: 266px;
+  background: #f5f5f5;
+  border-right: 1px solid #ddd;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar h2 {
+  padding: 16px 28px;
+  font-size: 18px;
+  background: #ecf0f1;
+  border-bottom: 1px solid #ddd;
+}
+
+.library-list {
+  list-style: none;
+  overflow-y: auto;
+  flex: 1;
+}
+
+.library-item {
+  padding: 16px 28px;
+  border-bottom: 1px solid #ddd;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.library-item:hover {
+  background: #e8e8e8;
+}
+
+.library-item.selected {
+  background: #d5e8f7;
+  border-left: 4px solid #3498db;
+}
+
+.library-item.marked {
+  background: #d5f5e3;
+  border-left: 4px solid #27ae60;
+}
+
+.marker-icon {
+  margin-right: 4px;
+}
+
+.library-item h3 {
+  font-size: 16px;
+  margin-bottom: 8px;
+  color: #2c3e50;
+}
+
+.library-item p {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 4px;
+}
+
+.library-item .lib-type {
+  display: inline-block;
+  background: #3498db;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+.map-container {
+  flex: 1;
+  position: relative;
+}
+
+.map {
+  width: 100%;
+  height: 100%;
+}
+
+/* Google Maps InfoWindow 닫기 버튼 스타일 오버라이드 */
+.gm-ui-hover-effect {
+  position: absolute !important;
+  right: 0 !important;
+}
+
+.homepage-link {
+  color: #1c9750;
+  text-decoration: none;
+  font-weight: 500;
+}
